@@ -19,12 +19,13 @@
 <h2>What stays on your device</h2>
 <p>Your settings, license key, saved custom tweaks and a random install ID are stored locally in your browser using chrome.storage. The extension has no analytics and no tracking. Invoice data, contact names and amounts on Xero pages are never read for sending and never leave your device.</p>
 <h2>Custom tweaks: what is sent</h2>
-<p>Only if you use the "custom tweaks" feature and type a request, the extension sends the following to our service, which passes it to an AI model provider (Groq) to build a rule that then runs in your browser:</p>
+<p>Only if you use the "custom tweaks" feature and submit a request, the extension sends the following to our own service (a Cloudflare Worker):</p>
 <ul>
 <li>the sentence you typed describing the change;</li>
 <li>the page's layout only (element types, structure and a fixed list of standard Xero interface labels; any other text is replaced with a placeholder);</li>
-<li>your license key and the random install ID, used to apply usage limits.</li>
+<li>your license key and a random install ID, which we use only to check your license and apply usage limits.</li>
 </ul>
+<p>Our service then passes only the typed sentence and the page layout to an AI model provider (Groq) to build a rule that runs in your browser. Your license key and install ID are not sent to the provider.</p>
 <p>Please do not include client or invoice details in what you type. We do not store the request text or the layout. Our provider states that it does not retain inference inputs or outputs by default, and may keep short-term logs for reliability and abuse prevention (see <a href="https://console.groq.com/docs/your-data">Groq's data documentation</a>). Nothing is sent unless you submit a request.</p>
 <h2>Buying a license</h2>
 <p>If you buy a license, payment is processed by Paddle, our payment provider and merchant of record. Paddle collects the information needed to process your payment (such as your email address and payment details) under <a href="https://www.paddle.com/legal/privacy">Paddle's own privacy policy</a>. We receive only your email address and a transaction reference, which we use to send you your license key and to verify it later.</p>
