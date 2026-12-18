@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Classic Tweaks for Xero - Lifetime License</title>
+<title>Classic Tweaks for Xero</title>
 <style>
   :root { color-scheme: light; }
   * { box-sizing: border-box; }
@@ -32,19 +32,19 @@
     <p class="sub">A small browser extension that makes the Xero web app calmer and denser to work in.</p>
     <h2>What it does</h2>
     <ul>
-      <li><strong>Compact classic layout</strong> (paid, ships with the next extension update): tightens spacing on invoice and bill screens, closer to the classic invoicing feel, for faster data entry.</li>
-      <li><strong>Promo banner dismissal</strong> (free): automatically hides promotional banners and nags inside Xero.</li>
+      <li><strong>Compact classic layout</strong>: tightens spacing on invoice and bill screens, closer to the classic invoicing feel, for faster data entry.</li>
+      <li><strong>Keyboard entry and old tab order</strong>: N for a new line, Enter for the next line, Ctrl+Enter to approve, and Tab follows the classic field order. The date picker stops stealing focus.</li>
+      <li><strong>Column hiding</strong>: hide Project, Tracking, Discount and Tax columns with one toggle.</li>
+      <li><strong>Promo banner dismissal</strong>: hides promotional banners and nags inside Xero.</li>
     </ul>
     <p class="muted">Each tweak can be switched on or off from the extension popup. Settings stay in your browser; nothing is collected or sent anywhere.</p>
   </div>
   <div class="card" id="buy">
-    <h2>Lifetime license</h2>
-    <p class="price">$5 <small>USD, one-time payment</small></p>
-    <span class="early">Early-bird price for the first 30 buyers. After that the price goes up.</span>
-    <p>One payment unlocks the compact classic layout forever, on all your browsers, including every future update.</p>
-    <p style="background:#fff7e6;border:1px solid #f0c36d;border-radius:8px;padding:12px 16px"><strong>Heads up:</strong> the paid compact classic layout ships with the next extension update, which is in Chrome Web Store review now. The version live today is free. If you buy now, your license key is emailed right away and activates the moment the update reaches your browser - and you lock in the early-bird price.</p>
-    <button class="buy" id="buyButton">Buy lifetime license - $5</button>
-    <p class="muted" style="margin-top:16px">Secure checkout by Paddle, our payment provider. 14-day refund guarantee - see the <a href="refund.html">refund policy</a>. After checkout, your license key is emailed to you.</p>
+    <h2>Free while it's in early access</h2>
+    <p class="price">Free <small>every tweak included</small></p>
+    <p>No account, no key, nothing to pay. Install it and every tweak is on; each one can be switched off from the popup.</p>
+    <p><a class="buy" href="https://chromewebstore.google.com/detail/jileoggaehinlcjgiminakbganhdhmll" style="text-decoration:none">Install from the Chrome Web Store</a></p>
+    <p class="muted" style="margin-top:16px">If you bought a $5 lifetime licence before 18 December 2026, your key still works and still unlocks everything. Nothing is needed from you.</p>
   </div>
   <div class="card">
     <nav>
@@ -58,14 +58,6 @@
     <p>Classic Tweaks for Xero is an independent tool and is not affiliated with or endorsed by Xero Limited.<br>Xero is a trademark of Xero Limited.</p>
   </footer>
 </div>
-<script src="https://cdn.paddle.com/paddle/v2/paddle.js"></script>
-<script>
-  Paddle.Initialize({ token: "live_f5d9afd2139cd73c0776945016c" });
-  document.getElementById("buyButton").addEventListener("click", function () {
-    Paddle.Checkout.open({
-      items: [{ priceId: "pri_01m7mtwe362hexynm30gd9erfs", quantity: 1 }]
-    });
-  });
-</script>
+
 </body>
 </html>
